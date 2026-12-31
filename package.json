@@ -1,0 +1,40 @@
+{
+  "name": "wa-tax-consultant-bot",
+  "version": "1.0.0",
+  "description": "Production-ready WhatsApp Group Tax Consultant Bot using Fonnte and Google Gemini API",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "node ./node_modules/tsx/dist/cli.mjs watch src/index.ts",
+    "build": "node ./node_modules/typescript/bin/tsc",
+    "start": "node dist/index.js",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "test:webhook": "node ./node_modules/tsx/dist/cli.mjs scripts/testWebhook.ts",
+    "test:unit": "node ./node_modules/tsx/dist/cli.mjs scripts/testWebhook.ts --unit"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "fonnte",
+    "gemini",
+    "tax",
+    "pajak",
+    "typescript",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
